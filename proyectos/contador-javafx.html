@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;600&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+
+    <title>Contador JavaFX - Eva Gallardo</title>
+
+    <link rel="icon" href="../assets/icons/icon-192.png">
+    <meta name="theme-color" content="#2B1F24">
+
+    <!-- CSS externos -->
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <!-- CSS específico para páginas de proyecto -->
+    <link rel="stylesheet" href="../css/proyecto.css">
+
+    <meta name="description" content="Componente visual propio para JavaFX con evento personalizado, empaquetado en un .jar y reutilizado en otro proyecto, con JUnit 5 y Javadoc.">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- ============================================
+             BARRA LATERAL IZQUIERDA
+             ============================================ -->
+        <aside class="layout__aside">
+            <section class="aside__user-info">
+
+                <!-- Foto y nombre -->
+                <div class="user-info__general">
+                    <div class="user-info__container-imagen">
+                        <img src="../assets/img/EvaGallardo.jpg" class="user-info__imagen" alt="foto perfil Eva Gallardo">
+                    </div>
+                    <h2 class="user-info__name">Eva Gallardo</h2>
+                    <h2 class="user-info__job">Desarrolladora de Aplicaciones<br>Multiplataforma (DAM)</h2>
+                </div>
+
+                <!-- Menú -->
+                <nav class="layout__menu">
+                    <ul class="menu__list">
+                        <li class="menu__option">
+                            <a href="../index.html" class="menu__link" data-menu="Inicio">
+                                <i class="fas fa-home menu__icon"></i>
+                            </a>
+                        </li>
+                        <li class="menu__option">
+                            <a href="../sobremi.html" class="menu__link" data-menu="Sobre Mí">
+                                <i class="fas fa-user menu__icon"></i>
+                            </a>
+                        </li>
+                        <li class="menu__option">
+                            <a href="../curriculum.html" class="menu__link" data-menu="Curriculum">
+                                <i class="fas fa-graduation-cap menu__icon"></i>
+                            </a>
+                        </li>
+                        <li class="menu__option">
+                            <a href="../portfolio.html" class="menu__link menu__link--active" data-menu="Portafolio">
+                                <i class="fas fa-briefcase menu__icon"></i>
+                            </a>
+                        </li>
+                        <li class="menu__option">
+                            <a href="../contacto.html" class="menu__link" data-menu="Contacto">
+                                <i class="fas fa-envelope menu__icon"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Redes -->
+                <div class="user-info__links">
+                    <ul class="links__social">
+                        <li class="social__option">
+                            <a href="https://github.com/evagr11" target="_blank" class="social__link">
+                                <i class="social__icon fa-brands fa-github"></i>
+                            </a>
+                        </li>
+                        <li class="social__option">
+                            <a href="https://www.linkedin.com/in/eva-gallardo-romero/" target="_blank" class="social__link">
+                                <i class="social__icon fa-brands fa-linkedin"></i>
+                            </a>
+                        </li>
+                        <li class="social__option">
+                            <a href="https://evagr.itch.io/" target="_blank" class="social__link">
+                                <i class="social__icon fa-brands fa-itch-io"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Botón CV -->
+                <div class="user-info__buttons">
+                    <a href="../assets/cv/CV_EvaGallardoRomero.pdf" download class="user-info__btn">
+                        Descargar CV
+                    </a>
+                </div>
+
+                <!-- Footer -->
+                <footer class="user-info__footer">
+                    &copy; 2026 Eva Gallardo
+                </footer>
+
+            </section>
+        </aside>
+
+        <!-- ============================================
+             CONTENIDO PRINCIPAL DERECHO
+             ============================================ -->
+        <main class="layout__content">
+
+            <section class="content__page content__proyecto">
+
+                <!-- Navegación de vuelta -->
+                <div class="proyecto__back">
+                    <a href="../portfolio.html" class="back__link">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Volver al portafolio
+                    </a>
+                </div>
+
+                <!-- Header del proyecto -->
+                <header class="proyecto__header">
+                    <div class="proyecto__icon-big">
+                        <i class="fa-solid fa-plus-minus"></i>
+                    </div>
+                    <h1 class="proyecto__title">Contador <span class="title__color">JavaFX</span></h1>
+                    <p class="proyecto__subtitle">Componente visual propio, con su evento personalizado, empaquetado en un .jar para usarlo en otros proyectos</p>
+                    <div class="status__badge status__badge--practice">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        Práctica de clase · Desarrollo de Interfaces
+                    </div>
+                    <div class="proyecto__tags">
+                        <span class="proyecto__tag">Escritorio</span>
+                        <span class="proyecto__tag">JavaFX</span>
+                        <span class="proyecto__tag">Componente</span>
+                        <span class="proyecto__tag">FXML</span>
+                        <span class="proyecto__tag">Maven</span>
+                        <span class="proyecto__tag">JUnit 5</span>
+                    </div>
+                </header>
+
+                <!-- Mockup + descarga -->
+                <div class="proyecto__hero">
+                    <div style="position: relative; width: 100%; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.15);">
+                        <img src="../assets/img/Contador/MockupContador.jpg" alt="Mockup de la ventana de prueba del Contador en un portátil, con otra ventana con el botón + desactivado y el FXML que usa el componente" style="width: 100%; display: block;">
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem 1rem; background: linear-gradient(to top, rgba(0,0,0,0.75), transparent); display: flex; justify-content: center;">
+                            <a href="https://github.com/evagr11/Contador/releases/latest" target="_blank" style="display: inline-flex; align-items: center; gap: 0.8rem; padding: 1rem 2.2rem; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: white; border-radius: 30px; font-weight: 600; font-size: 1.05rem; text-decoration: none; box-shadow: 0 5px 15px rgba(212, 165, 181, 0.3);">
+                                <i class="fa-brands fa-java" style="font-size: 1.2rem;"></i>
+                                Descargar Contador-1.0.jar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Descripción -->
+                <div class="proyecto__description">
+                    <h2 class="proyecto__section-title">Sobre el proyecto</h2>
+                    <p class="proyecto__text">
+                        <strong>Contador</strong> es un <strong>componente visual propio</strong> para <strong>JavaFX</strong>: un número entre dos botones, <strong>–</strong> y <strong>+</strong>, que lo bajan o lo suben de uno en uno sin salirse nunca de un mínimo y un máximo. Cada vez que el número cambia lanza un <strong>evento personalizado</strong>, <code>ContadorEvent</code>, para que la aplicación que lo use pueda reaccionar igual que con el <code>onAction</code> de un botón.
+                    </p>
+                    <p class="proyecto__text">
+                        Es la tarea 012 de <em>Desarrollo de Interfaces</em> de 2º de DAM. El componente vive en su propio proyecto y se empaqueta en <strong>Contador-1.0.jar</strong>; para comprobar que de verdad se puede reutilizar, hice un segundo proyecto, <strong>PruebaContador</strong>, que no tiene el código del contador y lo usa desde su FXML a través del .jar.
+                    </p>
+                </div>
+
+                <!-- Proceso -->
+                <div class="flow__section">
+                    <h2 class="proyecto__section-title">Del componente a otro proyecto</h2>
+                    <div class="flow__steps">
+                        <div class="flow__step">
+                            <div class="flow__icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+                            <h4 class="flow__title">Componente</h4>
+                            <p class="flow__text">Un HBox con –, el número y +</p>
+                        </div>
+                        <div class="flow__step">
+                            <div class="flow__icon"><i class="fa-solid fa-bolt"></i></div>
+                            <h4 class="flow__title">Evento</h4>
+                            <p class="flow__text">ContadorEvent con el valor anterior y el nuevo</p>
+                        </div>
+                        <div class="flow__step">
+                            <div class="flow__icon"><i class="fa-solid fa-box"></i></div>
+                            <h4 class="flow__title">.jar</h4>
+                            <p class="flow__text">Maven y datos en el MANIFEST.MF</p>
+                        </div>
+                        <div class="flow__step">
+                            <div class="flow__icon"><i class="fa-solid fa-window-maximize"></i></div>
+                            <h4 class="flow__title">PruebaContador</h4>
+                            <p class="flow__text">Lo usa desde el FXML como cualquier control</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Características -->
+                <h2 class="proyecto__section-title">Características principales</h2>
+                <div class="proyecto__features">
+                    <div class="feature__card">
+                        <div class="feature__icon"><i class="fa-solid fa-sliders"></i></div>
+                        <h3 class="feature__title">Valor y límites</h3>
+                        <p class="feature__text">Valor inicial, mínimo y máximo desde el constructor, con <code>set</code> o como atributos del FXML. Un valor fuera de rango se ajusta al límite más cercano.</p>
+                    </div>
+                    <div class="feature__card">
+                        <div class="feature__icon"><i class="fa-solid fa-ban"></i></div>
+                        <h3 class="feature__title">Botones que se desactivan</h3>
+                        <p class="feature__text">El – se apaga en el mínimo y el + en el máximo, así que no hay forma de salirse.</p>
+                    </div>
+                    <div class="feature__card">
+                        <div class="feature__icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3 class="feature__title">Evento propio</h3>
+                        <p class="feature__text">Llega tanto al pulsar un botón como al cambiar el valor desde el código, y no se lanza si el valor no cambia.</p>
+                    </div>
+                    <div class="feature__card">
+                        <div class="feature__icon"><i class="fa-solid fa-link"></i></div>
+                        <h3 class="feature__title">Propiedades JavaFX</h3>
+                        <p class="feature__text"><code>valorProperty()</code>, <code>minimoProperty()</code> y <code>maximoProperty()</code> de solo lectura, para escucharlas o usarlas en un <code>bind</code>.</p>
+                    </div>
+                </div>
+
+                <!-- Uso -->
+                <div class="proyecto__section">
+                    <h2 class="proyecto__section-title">Cómo se usa en otro proyecto</h2>
+                    <p class="proyecto__text">
+                        Se instala el .jar en el repositorio local de Maven con <code>mvn clean install</code>, se añade la dependencia <code>com.evagallardo:Contador:1.0</code> al <code>pom.xml</code> y <code>requires com.evagallardo.contador;</code> al <code>module-info.java</code>. A partir de ahí se escribe en el FXML como un control más:
+                    </p>
+                    <div class="console__window">
+                        <div class="console__bar">
+                            <span class="console__dot"></span><span class="console__dot"></span><span class="console__dot"></span>
+                            principal.fxml · PrincipalController.java
+                        </div>
+<pre class="console__output">&lt;?import com.evagallardo.contador.Contador?&gt;
+
+&lt;Contador fx:id="contadorEntradas" minimo="1" maximo="10" valor="2"
+          onValorCambiado="#valorCambiado"/&gt;
+
+@FXML
+private void valorCambiado(ContadorEvent evento) {
+    mensaje.setText("Ha pasado de " + evento.getValorAnterior()
+            + " a " + evento.getValorNuevo());
+}</pre>
+                    </div>
+                    <p class="proyecto__text">
+                        El atributo <code>valor</code> va después de <code>minimo</code> y <code>maximo</code>, porque se ajusta a los límites que haya en ese momento.
+                    </p>
+                </div>
+
+                <!-- Galería -->
+                <div class="proyecto__section">
+                    <h2 class="proyecto__section-title">La aplicación de prueba</h2>
+                    <div class="shots__grid">
+                        <figure class="shots__item">
+                            <img src="../assets/img/Contador/inicio.png" alt="Ventana de prueba al arrancar, con dos contadores" loading="lazy">
+                            <figcaption>Al arrancar</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img src="../assets/img/Contador/sumar.png" alt="El mensaje muestra que Entradas ha pasado de 4 a 5" loading="lazy">
+                            <figcaption>El evento escribe el último cambio</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img src="../assets/img/Contador/limite.png" alt="Entradas en el máximo con el botón + desactivado" loading="lazy">
+                            <figcaption>En el máximo, + se desactiva</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img src="../assets/img/Contador/minimo.png" alt="Los dos contadores en su mínimo" loading="lazy">
+                            <figcaption>Tras pulsar «Poner al mínimo»</figcaption>
+                        </figure>
+                    </div>
+                    <div class="shots__grid">
+                        <figure class="shots__item">
+                            <img src="../assets/img/Contador/pruebas.png" alt="Las ocho pruebas de JUnit superadas" loading="lazy">
+                            <figcaption>Las ocho pruebas de JUnit en verde</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img src="../assets/img/Contador/javadoc.png" alt="Javadoc de la clase Contador" loading="lazy">
+                            <figcaption>Javadoc de la clase Contador</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Tech Stack -->
+                <div class="proyecto__tech-stack">
+                    <h2 class="proyecto__section-title">Stack Tecnológico</h2>
+                    <div class="tech__categories">
+                        <div class="tech__category">
+                            <h4 class="tech__category-title">Lenguaje & UI</h4>
+                            <ul class="tech__list">
+                                <li><i class="fa-brands fa-java"></i> Java 11</li>
+                                <li><i class="fa-solid fa-window-maximize"></i> JavaFX 13 + FXML</li>
+                                <li><i class="fa-solid fa-bolt"></i> Event, EventType y fireEvent</li>
+                            </ul>
+                        </div>
+                        <div class="tech__category">
+                            <h4 class="tech__category-title">Calidad</h4>
+                            <ul class="tech__list">
+                                <li><i class="fa-solid fa-vial"></i> JUnit 5 (8 pruebas)</li>
+                                <li><i class="fa-solid fa-book"></i> Javadoc y memoria en LaTeX</li>
+                                <li><i class="fa-solid fa-cubes"></i> Módulos con module-info.java</li>
+                            </ul>
+                        </div>
+                        <div class="tech__category">
+                            <h4 class="tech__category-title">Herramientas</h4>
+                            <ul class="tech__list">
+                                <li><i class="fa-solid fa-cube"></i> Maven + maven-jar-plugin</li>
+                                <li><i class="fa-solid fa-laptop-code"></i> IntelliJ IDEA</li>
+                                <li><i class="fa-brands fa-github"></i> GitHub Pages y Releases</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Documentación -->
+                <section class="proyecto__section">
+                    <h2 class="proyecto__section-title">Documentación</h2>
+                    <div class="proyecto__pdf-container">
+                        <iframe
+                            src="../assets/pdf/Contador.pdf"
+                            class="proyecto__iframe"
+                            title="Documentación del componente Contador"
+                            loading="lazy"
+                            width="100%"
+                            height="700"
+                            style="border: none; border-radius: 16px;">
+                        </iframe>
+                    </div>
+                    <a href="../assets/pdf/Contador.pdf" download class="proyecto__canva-link" style="margin-top: 1rem; display: inline-flex;">
+                        <i class="fa-solid fa-download"></i> Descargar PDF
+                    </a>
+                </section>
+
+                <!-- Enlaces -->
+                <div class="proyecto__links">
+                    <h2 class="proyecto__section-title">Enlaces del proyecto</h2>
+                    <div class="links__container">
+                        <a href="https://github.com/evagr11/Contador/releases/latest" target="_blank" class="proyecto__link-btn proyecto__link-btn--primary">
+                            <i class="fa-brands fa-java"></i>
+                            Descargar el .jar
+                        </a>
+                        <a href="https://github.com/evagr11/Contador" target="_blank" class="proyecto__link-btn proyecto__link-btn--secondary">
+                            <i class="fa-brands fa-github"></i>
+                            Ver código en GitHub
+                        </a>
+                        <a href="https://evagr11.github.io/Contador/Contador/docs/" target="_blank" class="proyecto__link-btn proyecto__link-btn--secondary">
+                            <i class="fa-solid fa-book"></i>
+                            Javadoc
+                        </a>
+                        <a href="../assets/pdf/Contador.pdf" download class="proyecto__link-btn proyecto__link-btn--secondary">
+                            <i class="fa-solid fa-file-pdf"></i>
+                            Documentación PDF
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navegación entre proyectos -->
+                <div class="proyecto__nav">
+                    <a href="../portfolio.html" class="nav__btn nav__btn--prev">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <div class="nav__info">
+                            <span class="nav__label">Volver</span>
+                            <span class="nav__name">Portafolio</span>
+                        </div>
+                    </a>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
