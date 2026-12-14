@@ -164,7 +164,7 @@
                 <div class="proyecto__description">
                     <h2 class="proyecto__section-title">Sobre el proyecto</h2>
                     <p class="proyecto__text">
-                        <strong>Contador</strong> es un <strong>componente visual propio</strong> para <strong>JavaFX</strong>: un número entre dos botones, <strong>–</strong> y <strong>+</strong>, que lo bajan o lo suben de uno en uno sin salirse nunca de un mínimo y un máximo. Cada vez que el número cambia lanza un <strong>evento personalizado</strong>, <code>ContadorEvent</code>, para que la aplicación que lo use pueda reaccionar igual que con el <code>onAction</code> de un botón.
+                        <strong>Contador</strong> es un <strong>componente visual propio</strong> para <strong>JavaFX</strong>: un número entre dos botones, <strong>–</strong> y <strong>+</strong>, que lo bajan o lo suben de uno en uno sin salirse nunca de un mínimo y un máximo. Cada vez que el número cambia lanza un <strong>evento personalizado</strong>, <code>ContadorEvent</code>, para que la aplicación que lo use pueda reaccionar igual que con el <code>onAction</code> de un botón. La parte visual está en su propio FXML, <code>contador.fxml</code>, con <code>fx:root</code>, y la clase <code>Contador</code> solo tiene la lógica.
                     </p>
                     <p class="proyecto__text">
                         Es la tarea 012 de <em>Desarrollo de Interfaces</em> de 2º de DAM. El componente vive en su propio proyecto y se empaqueta en <strong>Contador-1.0.jar</strong>; para comprobar que de verdad se puede reutilizar, hice un segundo proyecto, <strong>PruebaContador</strong>, que no tiene el código del contador y lo usa desde su FXML a través del .jar.
@@ -178,7 +178,7 @@
                         <div class="flow__step">
                             <div class="flow__icon"><i class="fa-solid fa-puzzle-piece"></i></div>
                             <h4 class="flow__title">Componente</h4>
-                            <p class="flow__text">Un HBox con –, el número y +</p>
+                            <p class="flow__text">Vista en contador.fxml (fx:root) y lógica en la clase</p>
                         </div>
                         <div class="flow__step">
                             <div class="flow__icon"><i class="fa-solid fa-bolt"></i></div>
@@ -219,7 +219,7 @@
                     <div class="feature__card">
                         <div class="feature__icon"><i class="fa-solid fa-link"></i></div>
                         <h3 class="feature__title">Propiedades JavaFX</h3>
-                        <p class="feature__text"><code>valorProperty()</code>, <code>minimoProperty()</code> y <code>maximoProperty()</code> de solo lectura, para escucharlas o usarlas en un <code>bind</code>.</p>
+                        <p class="feature__text"><code>valorProperty()</code>, <code>minimoProperty()</code> y <code>maximoProperty()</code>, para escucharlas o usarlas en un <code>bind</code>.</p>
                     </div>
                 </div>
 
@@ -291,7 +291,7 @@ private void valorCambiado(ContadorEvent evento) {
                             <h4 class="tech__category-title">Lenguaje & UI</h4>
                             <ul class="tech__list">
                                 <li><i class="fa-brands fa-java"></i> Java 11</li>
-                                <li><i class="fa-solid fa-window-maximize"></i> JavaFX 13 + FXML</li>
+                                <li><i class="fa-solid fa-window-maximize"></i> JavaFX 13 + FXML con fx:root</li>
                                 <li><i class="fa-solid fa-bolt"></i> Event, EventType y fireEvent</li>
                             </ul>
                         </div>
